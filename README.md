@@ -26,7 +26,7 @@ I’m a software engineer from Tunisia, graduated from ESPRIT in 2026 with a spe
 </p>
 
 <p align="center">
-  <img width="100%" alt="Snake moving through my contributions" src="https://raw.githubusercontent.com/mohamedazizhamoudaa/mohamedazizhamoudaa/output/snake.svg" />
+  <img width="100%" alt="Snake moving through my contributions" src="snake.svg" />
 </p>
 
 ## Get in touch
